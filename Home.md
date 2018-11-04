@@ -23,3 +23,13 @@ Location::NONE
 ctest -C All
 
 -> regenerate tests
+
+----
+
+a=100;
+
+for (i = [0:a*a]){
+    echo(i);
+}
+
+----
