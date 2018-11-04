@@ -17,3 +17,9 @@ https://github.com/openscad/openscad/blob/master/src/context.cc#L150
 ----
 
 Location::NONE
+
+----
+
+ctest -C All
+
+-> regenerate tests
